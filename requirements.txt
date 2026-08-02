@@ -1,0 +1,16 @@
+# Python Dependencies for Atlas AI Coding Agent (Python 3.11+)
+
+# Core LLM Integrations (Optional if using built-in rule/heuristic engine fallback)
+google-generativeai>=0.3.0
+openai>=1.0.0
+anthropic>=0.18.0
+
+# Environment Configuration
+python-dotenv>=1.0.0
+
+# Frontend & HTTP Clients
+streamlit>=1.30.0
+requests>=2.31.0
+
+# System & Utilities
+typing-extensions>=4.5.0
